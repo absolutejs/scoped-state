@@ -1,5 +1,5 @@
 import { defineManifest } from '@absolutejs/manifest';
-import { Type } from '@sinclair/typebox';
+import { Type } from 'typebox';
 import type { ScopedStateConfig } from './types';
 
 /* The setup object IS the package's whole config and it is plain JSON

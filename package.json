@@ -7,13 +7,13 @@
 		"url": "https://github.com/absolutejs/scoped-state/issues"
 	},
 	"dependencies": {
-		"@absolutejs/manifest": "^0.9.0",
-		"@sinclair/typebox": "^0.34.0"
+		"@absolutejs/manifest": "^0.10.0",
+		"typebox": "^1.4.8"
 	},
 	"description": "A state management library for Elysia, scoped to individual users.",
 	"devDependencies": {
 		"@absolutejs/absolute": "^0.20.0-beta.0",
-		"@absolutejs/changelog": "^0.6.0",
+		"@absolutejs/changelog": "^0.9.1",
 		"@elysia/static": "2.0.0-beta.2",
 		"@stylistic/eslint-plugin-ts": "4.2.0",
 		"@types/bun": "latest",
@@ -25,7 +25,6 @@
 		"eslint-plugin-security": "3.0.1",
 		"exact-mirror": "1.2.4",
 		"prettier": "3.5.3",
-		"typebox": "1.3.16",
 		"typescript": "5.9.3",
 		"typescript-eslint": "8.32.0"
 	},
@@ -63,8 +62,17 @@
 		"url": "https://github.com/absolutejs/scoped-state.git"
 	},
 	"scripts": {
-		"build": "rm -rf dist && bun build src/index.ts src/manifest.ts --outdir dist --root ./src --target=bun --external elysia && tsc --emitDeclarationOnly --project tsconfig.build.json && absolute-manifest emit", "check:package": "absolute-changelog check", "config": "absolute config", "dev": "bun run --watch example/server.ts", "format": "prettier --write \"./**/*.{js,jsx,ts,tsx,css,json,mjs,md,html}\"", "lint": "eslint ./", "prepublishOnly": "bun run check:package", "release": "bun run format && bun run build && bun publish", "test": "bun test", "typecheck": "bun run tsc --noEmit"
+		"build": "rm -rf dist && bun build src/index.ts src/manifest.ts --outdir dist --root ./src --target=bun --external elysia && tsc --emitDeclarationOnly --project tsconfig.build.json && absolute-manifest emit",
+		"check:package": "absolute-changelog check",
+		"config": "absolute config",
+		"dev": "bun run --watch example/server.ts",
+		"format": "prettier --write \"./**/*.{js,jsx,ts,tsx,css,json,mjs,md,html}\"",
+		"lint": "eslint ./",
+		"prepublishOnly": "bun run check:package",
+		"release": "bun run format && bun run build && bun publish",
+		"test": "bun test",
+		"typecheck": "bun run tsc --noEmit"
 	},
 	"types": "./dist/src/index.d.ts",
-	"version": "0.3.1"
+	"version": "0.3.2"
 }
